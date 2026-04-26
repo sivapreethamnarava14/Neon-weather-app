@@ -1,0 +1,96 @@
+body {
+
+    background-color: black;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    height: 100vh;
+
+    margin: 0;
+
+    font-family: 'Segoe UI', sans-serif;
+
+    color: rgb(0, 0, 0);
+
+}
+
+/* the colour is blue */
+
+.card {
+
+    background: #e0e0e0;
+
+    padding: 40px;
+
+    border-radius: 20px;
+    box-shadow: 0 0 20px 5px #7b68ee; /* Purple/Blue glow */
+
+    text-align: center;
+
+    width: 300px;
+
+}
+
+
+
+input {
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin: 10px 0;
+
+    border-radius: 5px;
+
+    border: 1px solid #ccc;
+
+    box-sizing: border-box;
+
+}
+
+
+
+button {
+
+    background-color: #7b68ee;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 20px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+
+/* Glow effect on hover */
+
+button:hover {
+
+    box-shadow: 0 0 15px 5px #7b68ee;
+
+}
+
+
+
+#result {
+
+    margin-top: 20px;
+
+    color: black;
+
+    font-weight: bold;
+
+}
